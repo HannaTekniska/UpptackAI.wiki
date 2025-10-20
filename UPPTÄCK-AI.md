@@ -1,4 +1,4 @@
-# 🤖 ANVÄNDARSTÖD – UPPTÄCK AI
+# 🤖 ANVÄNDARSTÖD 
 
 Så används ML i verkligheten
 ●	Spamfilter: AI får tusentals exempel på skräppost vs vanliga mejl och lär sig känna igen mönster (ordval, länkar, avsändare).
